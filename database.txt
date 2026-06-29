@@ -1,0 +1,9 @@
+Glenn,XI,098764,00 Februapril 2039,Aktif
+Alex,X,093920,00 Fepril 2033,Mutasi
+Kratos,XII,0234,00 Meijuni 9999,Drop Out
+Napoleon,XII,098765555,02 juni 0000,Tinggal Kelas
+Fredrick,XI,998877,20 Agustus 2028,Aktif
+Dereck,X,877656,29 Februari 2024,Aktif
+Brandon,XI,556633,32 Januari 2029,Mutasi
+Hendrikson,X,9975,5 Januari 2007,Mutasi
+KingGlenn,XI,2020202020,22 Mei 2000,Aktif
